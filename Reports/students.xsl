@@ -12,12 +12,31 @@
                 <meta charset="UTF-8"/>
                 <title>Student Academic Report</title>
                 <style>
-                    body { font-family: Arial, sans-serif; margin: 30px; color: #222; }
-                    h1 { margin-bottom: 16px; }
-                    table { border-collapse: collapse; width: 100%; max-width: 720px; }
-                    th, td { border: 1px solid #333; padding: 8px 12px; text-align: left; }
-                    th { background-color: #efefef; }
-                    p.summary { margin-top: 16px; font-weight: bold; }
+                    body { 
+                        font-family: Arial, sans-serif; 
+                        margin: 30px; 
+                        color: #222; 
+                    }
+                    h1 { 
+                        margin-bottom: 16px; 
+                    }
+                    table { 
+                        border-collapse: collapse; 
+                        width: 100%; 
+                        max-width: 720px; 
+                    }
+                    th, td { 
+                        border: 1px solid #333; 
+                        padding: 8px 12px; 
+                        text-align: left; 
+                    }
+                    th { 
+                        background-color: #efefef; 
+                    }
+                    p.summary { 
+                        margin-top: 16px; 
+                        font-weight: bold; 
+                    }
                 </style>
             </head>
             <body>
