@@ -1,0 +1,24 @@
+2026-12-05 22:35:38 | INFO | ==================================================
+2026-12-05 22:35:38 | INFO | Backup started | Mode: DRY-RUN | Time: 2026-12-05 22:35:38
+2026-12-05 22:35:38 | INFO | Selected file: Data/students.xml
+2026-12-05 22:35:38 | INFO | Selected file: Reports/students.html
+2026-12-05 22:35:38 | INFO | Selected file: Reports/students.xsl
+2026-12-05 22:35:38 | INFO | Dry-run completed | Previewed: 3 | Errors: 0
+2026-12-05 22:37:18 | INFO | ==================================================
+2026-12-05 22:37:18 | INFO | Backup started | Mode: ACTUAL BACKUP | Time: 2026-12-05 22:37:18
+2026-12-05 22:37:18 | INFO | Selected file: Data/students.xml
+2026-12-05 22:37:18 | INFO | Selected file: Reports/students.html
+2026-12-05 22:37:18 | INFO | Selected file: Reports/students.xsl
+2026-12-05 22:37:18 | INFO | Copied successfully: Data/students.xml -> Backups/Data/students.xml
+2026-12-05 22:37:18 | INFO | Copied successfully: Reports/students.html -> Backups/Reports/students.html
+2026-12-05 22:37:18 | INFO | Copied successfully: Reports/students.xsl -> Backups/Reports/students.xsl
+2026-12-05 22:37:18 | INFO | Backup finished | Status: COMPLETED SUCCESSFULLY | Copied: 3 | Skipped: 0 | Failed: 0
+2026-12-05 22:37:29 | INFO | ==================================================
+2026-12-05 22:37:29 | INFO | Backup started | Mode: ACTUAL BACKUP | Time: 2026-12-05 22:37:29
+2026-12-05 22:37:29 | INFO | Selected file: Data/students.xml
+2026-12-05 22:37:29 | INFO | Selected file: Reports/students.html
+2026-12-05 22:37:29 | INFO | Selected file: Reports/students.xsl
+2026-12-05 22:37:29 | WARNING | Skipped (destination already exists): Data/students.xml
+2026-12-05 22:37:29 | WARNING | Skipped (destination already exists): Reports/students.html
+2026-12-05 22:37:29 | WARNING | Skipped (destination already exists): Reports/students.xsl
+2026-12-05 22:37:29 | INFO | Backup finished | Status: COMPLETED SUCCESSFULLY | Copied: 0 | Skipped: 3 | Failed: 0

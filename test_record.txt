@@ -1,0 +1,17 @@
+ITIPTECH FINAL PRACTICAL EXAMINATION - TEST RECORD
+Environment: Ubuntu 26.04.1 LTS (Linux 7.0.0-44-generic, x86_64) | Python 3.14.4 | Visual Studio Code
+Date Tested: December 5, 2026
+
+Test No. | Program/Feature Tested    | Actual Result                                                                                                           | Status
+---------|---------------------------|-------------------------------------------------------------------------------------------------------------------------|-------
+1        | System information        | Displayed Linux OS, release 7.0.0-44-generic, x86_64, Python 3.14.4, user holy-face, CWD; auto-created Reports/ folder. | PASS
+2        | SAX parsing               | Displayed all 6 student records (2026-001 to 2026-006) with namespace-aware SAX handler and character buffering.        | PASS
+3        | DOM parsing               | Displayed the same 6 student records and total count (6) using getElementsByTagNameNS().                                | PASS
+4        | XPath queries             | Returned 6 students, 4 BSIT students, 3 grades < 1.75, exact average 1.625, rounded average 1.63.                       | PASS
+5        | XSLT transformation       | Generated Reports/students.html; browser displayed Student Academic Report table with 6 records and total count (6).    | PASS
+6        | Backup dry-run            | Previewed 3 files (Data/students.xml, Reports/students.html, Reports/students.xsl); Backups/ remained empty.            | PASS
+7        | Actual backup             | Copied 3 files to Backups/ using shutil.copy2(); summary showed Copied: 3, Skipped: 0, Failed: 0.                       | PASS
+8        | Duplicate file protection | Re-ran actual backup; all 3 existing backups were skipped (Copied: 0, Skipped: 3, Failed: 0), none overwritten.         | PASS
+9        | Missing XML file handling | Temporarily changed xpath_report.py target to missing_students.xml; caught FileNotFoundError cleanly; restored file.    | PASS
+10       | Backup file verification  | Verified via --verify: Data/students.xml matched size (757 bytes) and SHA-256 (e35b739be34d3e07620cee56978f168c2dd2bb980c2bd09943b947e2f7ef7445); Reports/students.html (1299 bytes) and Reports/students.xsl (2100 bytes) also matched. | PASS
+11       | Logging                   | Logs/backup.log recorded timestamps (22:35:38, 22:37:18, 22:37:29), selected files, copies, skipped warnings, and status. | PASS
